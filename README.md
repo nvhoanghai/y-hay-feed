@@ -9,3 +9,7 @@ App Ý Hay tải `index.json`, rồi chỉ tải những file tháng có thay đ
 Thêm ý mới: sửa file tháng hiện tại → `node build-index.js` → `node check.js` → commit & push.
 
 Mỗi ý được viết lại bằng tiếng Việt từ sách, bài viết, nghiên cứu có thật, kèm nguồn.
+
+## App web cho iPhone
+Thư mục `app/` là bản web của Ý Hay, chạy tại https://nvhoanghai.github.io/y-hay-feed/app/
+Mở bằng Safari trên iPhone → nút Chia sẻ → “Thêm vào MH chính”. Tác vụ nạp ý hằng tối không đụng tới thư mục này.
