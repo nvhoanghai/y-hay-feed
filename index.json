@@ -1,7 +1,7 @@
 {
  "version": 2,
  "updated": "2026-12-04",
- "total": 380,
+ "total": 390,
  "files": [
   {
    "path": "ideas/2026-11.json",
@@ -10,8 +10,8 @@
   },
   {
    "path": "ideas/2026-12.json",
-   "count": 130,
-   "sha": "8dbd06490eb4"
+   "count": 140,
+   "sha": "f15012ad97b5"
   }
  ]
 }
